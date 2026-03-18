@@ -1,3 +1,4 @@
+# Netflix Clone(Movie database only) on Cloud using Jenkins - DevSecOps Project!
 <div align="center">
   <img src="./public/assets/DevSecOps.png" alt="Logo" width="100%" height="100%">
 
@@ -16,6 +17,6 @@
 
 <div align="center">
   <img src="./public/assets/argocd.jpg" alt="Logo" width="100%" height="100%">
-  <p align="center">Home Page</p>
+  <p align="center">Argocd Page</p>
 </div>
 
